@@ -1,0 +1,12 @@
+[project]
+name = "pairs-jw2015"
+version = "1.0.0"
+description = "Replication and extension of Jacobs & Weber (2015), 'On the determinants of pairs trading profitability'"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 130
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]

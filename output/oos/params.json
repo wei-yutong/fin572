@@ -1,0 +1,40 @@
+{
+  "first_trading_month": "1962-01",
+  "last_trading_month": "2008-12",
+  "exchcd": [
+    1,
+    2
+  ],
+  "shrcd": [
+    10,
+    11
+  ],
+  "formation_months": 12,
+  "trading_months": 6,
+  "n_pairs": 100,
+  "size_quantile": 0.5,
+  "size_median_universe": "all",
+  "trade_filter": "volume",
+  "industry_mode": "different",
+  "require_ff49": true,
+  "exclude_utilities": false,
+  "unique_firms": false,
+  "trigger_sigma": 2.0,
+  "sigma_ddof": 0,
+  "sigma_def": "std",
+  "converge_band": 0.0,
+  "hold_from": "entry",
+  "skip_days": 1,
+  "skip_applies_to_exit": true,
+  "max_hold_months": 1,
+  "renormalize_trading": true,
+  "allow_reopen": true,
+  "require_fresh_divergence": true,
+  "rearm": "cross",
+  "extend_past_period": true,
+  "shumway_missing_dlret": -0.3,
+  "shumway_code_range": [
+    500,
+    599
+  ]
+}

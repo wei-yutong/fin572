@@ -1,0 +1,27 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# licensed or large data (CRSP, Compustat, I/B/E/S, RavenPack, Datastream via WRDS)
+data/
+
+# engine trade lists and intermediate files (rebuilt by the scripts; derived from CRSP)
+output/**/*.parquet
+output/**/*.npy
+output/**/*.pkl
+output/**/*.csv
+output/logs/
+output/checkin1_images/
+
+# report and write-up builders, write-ups and course material (kept locally, not submitted)
+archive/
+docs/
+*.pdf
+
+# figures from the check-in write-ups (no longer used)
+output/figures/checkin2_oos_by_year.png
+output/figures/fig2_cum.png
